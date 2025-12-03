@@ -73,9 +73,9 @@ Edit
 
 ## 🙋‍♂️ Author
 
-**Saptarshi Karmakar**  
+**Jahanvi Kumari** 
 Aspiring Data Analyst | Python & Power BI Enthusiast  
-[GitHub Profile](https://github.com/Saptarshi014)
+[GitHub Profile](https://github.com/jahanvikumari18)
 
 ---
 
